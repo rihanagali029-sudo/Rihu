@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dhul-Qarnayn Construction — Portfolio</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <!-- Bootstrap Icons -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    rel="stylesheet"
+  />
+</head>
+<body class="bg-dark text-light">
+
+  <!-- HEADER / NAVBAR -->
+  <header class="sticky-top bg-dark border-bottom border-secondary-subtle py-3">
+    <div class="container d-flex flex-wrap align-items-center justify-content-between gap-3">
+      <!-- Construction SVG Logo + Brand -->
+      <a href="#home" class="d-flex align-items-center gap-2 text-decoration-none text-light">
+        <span class="d-inline-flex align-items-center justify-content-center rounded-circle bg-warning text-dark p-2">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M8 1a7 7 0 0 0-7 7h14a7 7 0 0 0-7-7m0 1.5a5.5 5.5 0 0 1 5.458 5H2.542A5.5 5.5 0 0 1 8 2.5M1 9.5h14v1.5H1zm1.5 2.5h11V14h-11z"/>
+          </svg>
+        </span>
+        <span class="fs-5 fw-bold">Dhul-Qarnayn <span class="text-warning">Construction</span></span>
+      </a>
+
+      <!-- Pill Navigation Buttons -->
+      <nav aria-label="Primary Navigation" class="d-flex flex-wrap align-items-center gap-2">
+        <a href="#home" class="btn btn-secondary bg-opacity-25 text-light border border-secondary-subtle rounded-pill px-4 py-2 fw-medium">
+          Home
+        </a>
+        <a href="#about" class="btn btn-secondary bg-opacity-25 text-light border border-secondary-subtle rounded-pill px-4 py-2 fw-medium">
+          About
+        </a>
+        <a href="#container" class="btn btn-secondary bg-opacity-25 text-light border border-secondary-subtle rounded-pill px-4 py-2 fw-medium">
+          Container
+        </a>
+        <a href="#skills" class="btn btn-secondary bg-opacity-25 text-light border border-secondary-subtle rounded-pill px-4 py-2 fw-medium">
+          Skill
+        </a>
+        <a href="#blog" class="btn btn-secondary bg-opacity-25 text-light border border-secondary-subtle rounded-pill px-4 py-2 fw-medium">
+          Blog
+        </a>
+        <a href="#contact" class="btn btn-secondary bg-opacity-25 text-light border border-secondary-subtle rounded-pill px-4 py-2 fw-medium">
+          Contact Us
+        </a>
+        <button
+          class="btn btn-warning text-dark rounded-pill px-3 py-2 fw-semibold"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#quoteDrawer"
+          aria-controls="quoteDrawer"
+        >
+          <i class="bi bi-calculator me-1"></i> Quote
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HOME / HERO + UPGRADED CAROUSEL -->
+  <section id="home" class="py-5 border-bottom border-secondary-subtle">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <span class="badge rounded-pill text-bg-warning text-dark mb-3 px-3 py-2">
+            <i class="bi bi-shield-check me-1"></i> Inspired by Strength, Integrity &amp; Engineering
+          </span>
+          <h1 class="display-5 fw-bold mb-3">
+            Building Enduring Structures with <span class="text-warning">Dhul-Qarnayn</span>
+          </h1>
+          <p class="lead text-secondary mb-4">
+            We combine heavy-duty materials, disciplined project management, and modern structural engineering
+            to deliver residential, commercial, and infrastructure projects.
+          </p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="#container" class="btn btn-warning text-dark rounded-pill px-4 py-2 fw-semibold">
+              Explore Materials &amp; Amounts
+            </a>
+            <button
+              class="btn btn-outline-warning rounded-pill px-4 py-2"
+              data-bs-toggle="modal"
+              data-bs-target="#storyModal"
+            >
+              Read Dhul-Qarnayn's Story
+            </button>
+          </div>
+        </div>
+
+        <!-- Upgraded Bootstrap Carousel -->
+        <div class="col-lg-6">
+          <div id="heroCarousel" class="carousel slide carousel-fade rounded-4 overflow-hidden border border-warning-subtle shadow-lg" data-bs-ride="carousel">
+            <div class="position-absolute top-0 end-0 m-3 z-3">
+              <span id="carouselCounter" class="badge rounded-pill text-bg-dark border border-warning px-3 py-2">
+                Slide 1 / 3
+              </span>
+            </div>
+
+            <div class="carousel-indicators mb-2">
+              <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active rounded-pill" aria-current="true" aria-label="Slide 1"></button>
+              <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" class="rounded-pill" aria-label="Slide 2"></button>
+              <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" class="rounded-pill" aria-label="Slide 3"></button>
+            </div>
+
+            <div class="carousel-inner">
+              <div class="carousel-item active" data-bs-interval="4500">
+                <img
+                  src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80"
+                  class="d-block w-100 object-fit-cover"
+                  style="height: 380px;"
+                  alt="Structural steel and crane construction site"
+                />
+                <div class="carousel-caption start-0 end-0 bottom-0 p-3 bg-dark bg-opacity-75 border-top border-warning-subtle text-start">
+                  <span class="badge text-bg-warning text-dark mb-1">Steel Supply</span>
+                  <h5 class="fw-bold mb-1">Iron-Core Structural Frames</h5>
+                  <p class="small text-light mb-0">High-tensile reinforcement inspired by Dhul-Qarnayn's mountain barrier.</p>
+                </div>
+              </div>
+
+              <div class="carousel-item" data-bs-interval="4500">
+                <img
+                  src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80"
+                  class="d-block w-100 object-fit-cover"
+                  style="height: 380px;"
+                  alt="Engineers inspecting concrete building site"
+                />
+                <div class="carousel-caption start-0 end-0 bottom-0 p-3 bg-dark bg-opacity-75 border-top border-info-subtle text-start">
+                  <span class="badge text-bg-info text-dark mb-1">Quality Control</span>
+                  <h5 class="fw-bold mb-1">Milestone-Verified Concrete Audits</h5>
+                  <p class="small text-light mb-0">Every pour is checked for slump, curing, and load rating before advancing.</p>
+                </div>
+              </div>
+
+              <div class="carousel-item" data-bs-interval="4500">
+                <img
+                  src="https://images.unsplash.com/photo-1590644365607-1c5a519a7a37?auto=format&fit=crop&w=1200&q=80"
+                  class="d-block w-100 object-fit-cover"
+                  style="height: 380px;"
+                  alt="Modern commercial building facade under development"
+                />
+                <div class="carousel-caption start-0 end-0 bottom-0 p-3 bg-dark bg-opacity-75 border-top border-success-subtle text-start">
+                  <span class="badge text-bg-success mb-1">Civic &amp; Commercial</span>
+                  <h5 class="fw-bold mb-1">Long-Horizon Architectural Builds</h5>
+                  <p class="small text-light mb-0">Designed for decades of service with low lifecycle maintenance.</p>
+                </div>
+              </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT, DHUL-QARNAYN HISTORY + SEE MORE + SYSTEM COMPARISON -->
+  <section id="about" class="py-5 border-bottom border-secondary-subtle">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-7">
+          <h2 class="fw-bold mb-3">About Dhul-Qarnayn &amp; His Simple History</h2>
+          <p class="text-secondary">
+            In the Quran (Surah Al-Kahf), <strong class="text-light">Dhul-Qarnayn</strong> is remembered as a just ruler
+            and capable builder who traveled across lands to help people, uphold fairness, and solve real problems.
+          </p>
+
+          <div class="card bg-body-tertiary border-warning-subtle rounded-4 mb-3">
+            <div class="card-body">
+              <h5 class="card-title text-warning"><i class="bi bi-bricks me-2"></i>The Barrier Story (Simply Told)</h5>
+              <p class="card-text text-secondary mb-3">
+                When a community trapped between two mountains asked for protection from destructive raiders,
+                Dhul-Qarnayn gathered <strong>pieces of iron</strong> to fill the gap, heated them until glowing, and poured
+                <strong>molten copper/bronze</strong> over them—creating a barrier so strong it could neither be climbed nor breached.
+              </p>
+
+              <div class="d-flex flex-wrap gap-2">
+                <button
+                  class="btn btn-warning text-dark rounded-pill px-4 btn-sm fw-semibold"
+                  type="button"
+                  data-bs-toggle="modal"
+                  data-bs-target="#storyModal"
+                >
+                  <i class="bi bi-book-open me-1"></i> See More
+                </button>
+                <button
+                  class="btn btn-outline-light rounded-pill px-3 btn-sm"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#extraHistory"
+                  aria-expanded="false"
+                  aria-controls="extraHistory"
+                >
+                  Quick Summary
+                </button>
+              </div>
+
+              <div class="collapse mt-3" id="extraHistory">
+                <div class="p-3 rounded-3 bg-dark border border-secondary-subtle small text-secondary">
+                  Key takeaway: Dhul-Qarnayn refused payment for vanity, credited God for the capability,
+                  and engineered a composite (iron + copper) barrier rather than a single weak layer.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Why Prefer Dhul-Qarnayn Over Continuous Construction System -->
+          <div class="card bg-body-tertiary border-info-subtle rounded-4">
+            <div class="card-body">
+              <h5 class="card-title text-info">
+                <i class="bi bi-diagram-3 me-2"></i>Why I Prefer Dhul-Qarnayn to a Continuous Construction System
+              </h5>
+              <p class="small text-secondary mb-3">
+                A <em>continuous construction system</em> pushes non-stop pouring and speed, which can hide curing gaps,
+                rebar mistakes, or cost spikes. The <strong>Dhul-Qarnayn method</strong> pairs staged structural gates with
+                composite reinforcement:
+              </p>
+              <div class="table-responsive">
+                <table class="table table-dark table-sm table-bordered align-middle mb-0 small">
+                  <thead>
+                    <tr class="text-warning">
+                      <th>Aspect</th>
+                      <th>Dhul-Qarnayn System</th>
+                      <th>Continuous System</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Workflow</td>
+                      <td>Staged verification &amp; composite locking</td>
+                      <td>Non-stop flow; harder to pause &amp; fix</td>
+                    </tr>
+                    <tr>
+                      <td>Material Strategy</td>
+                      <td>Measured core (iron/steel) + protective seal</td>
+                      <td>Uniform mix; higher waste if specs slip</td>
+                    </tr>
+                    <tr>
+                      <td>Accountability</td>
+                      <td>Clear community &amp; engineer sign-offs</td>
+                      <td>Speed-first; audit bottlenecks</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="card bg-body-tertiary border-secondary-subtle rounded-4 h-100">
+            <div class="card-body d-flex flex-column justify-content-between">
+              <div>
+                <h5 class="card-title fw-bold mb-3">Core Principles</h5>
+                <ul class="list-group list-group-flush bg-transparent">
+                  <li class="list-group-item bg-transparent text-light border-secondary-subtle px-0">
+                    <i class="bi bi-check-circle-fill text-warning me-2"></i><strong>Verified Quantities:</strong> Transparent estimates &amp; weighed specs.
+                  </li>
+                  <li class="list-group-item bg-transparent text-light border-secondary-subtle px-0">
+                    <i class="bi bi-check-circle-fill text-warning me-2"></i><strong>Iron &amp; Alloy Discipline:</strong> High-tensile reinforcement.
+                  </li>
+                  <li class="list-group-item bg-transparent text-light border-secondary-subtle px-0">
+                    <i class="bi bi-check-circle-fill text-warning me-2"></i><strong>Safety First:</strong> Zero-compromise site standards.
+                  </li>
+                </ul>
+              </div>
+              <div class="mt-4 pt-3 border-top border-secondary-subtle d-flex justify-content-between text-center">
+                <div>
+                  <div class="fs-4 fw-bold text-warning">120+</div>
+                  <div class="small text-secondary">Projects</div>
+                </div>
+                <div>
+                  <div class="fs-4 fw-bold text-warning">15 yrs</div>
+                  <div class="small text-secondary">Experience</div>
+                </div>
+                <div>
+                  <div class="fs-4 fw-bold text-warning">100%</div>
+                  <div class="small text-secondary">Code Compliant</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTAINER: CONSTRUCTION MATERIALS & AMOUNTS -->
+  <section id="container" class="py-5 border-bottom border-secondary-subtle">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-4">
+        <div>
+          <span class="badge text-bg-secondary rounded-pill mb-2">Container Showcase</span>
+          <h2 class="fw-bold mb-1">Construction Materials &amp; Amounts</h2>
+          <p class="text-secondary mb-0">Standard reference quantities per 150 m² structural build (adjustable in Quote).</p>
+        </div>
+        <ul class="nav nav-pills gap-2" id="materialTabs" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active rounded-pill" data-bs-toggle="pill" data-bs-target="#all-materials" type="button" role="tab">
+              All Materials
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link rounded-pill" data-bs-toggle="pill" data-bs-target="#bulk-summary" type="button" role="tab">
+              Total Bill of Quantities
+            </button>
+          </li>
+        </ul>
+      </div>
+
+      <div class="tab-content">
+        <div class="tab-pane fade show active" id="all-materials" role="tabpanel">
+          <div class="row g-4">
+            <!-- Steel -->
+            <div class="col-md-6 col-lg-3">
+              <div class="card h-100 bg-body-tertiary border-warning rounded-4 overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80"
+                  class="card-img-top object-fit-cover"
+                  style="height: 180px;"
+                  alt="Structural steel bars and rebar"
+                />
+                <div class="card-body">
+                  <span class="badge text-bg-warning text-dark mb-2">Amount: 6.75 Tons</span>
+                  <h5 class="card-title">Structural Steel &amp; Rebar</h5>
+                  <p class="card-text small text-secondary">
+                    Deformed bars (12mm–20mm) for footings, columns, beams, and slabs.
+                  </p>
+                </div>
+                <div class="card-footer bg-transparent border-secondary-subtle small text-warning">
+                  ~45 kg / m²
+                </div>
+              </div>
+            </div>
+
+            <!-- Cement -->
+            <div class="col-md-6 col-lg-3">
+              <div class="card h-100 bg-body-tertiary border-secondary-subtle rounded-4 overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=800&q=80"
+                  class="card-img-top object-fit-cover"
+                  style="height: 180px;"
+                  alt="Portland cement bags and concrete mix"
+                />
+                <div class="card-body">
+                  <span class="badge text-bg-info text-dark mb-2">Amount: 600 Bags</span>
+                  <h5 class="card-title">Portland Cement (50 kg)</h5>
+                  <p class="card-text small text-secondary">
+                    Essential binder (30 tonnes total) for foundations, mortar, and structural mixes.
+                  </p>
+                </div>
+                <div class="card-footer bg-transparent border-secondary-subtle small text-info">
+                  ~4 bags / m²
+                </div>
+              </div>
+            </div>
+
+            <!-- Aggregates -->
+            <div class="col-md-6 col-lg-3">
+              <div class="card h-100 bg-body-tertiary border-secondary-subtle rounded-4 overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1590069261209-f8e9b8642343?auto=format&fit=crop&w=800&q=80"
+                  class="card-img-top object-fit-cover"
+                  style="height: 180px;"
+                  alt="Gravel aggregate and crushed stone"
+                />
+                <div class="card-body">
+                  <span class="badge text-bg-secondary mb-2">Amount: 95 m³</span>
+                  <h5 class="card-title">Aggregates, Gravel &amp; Sand</h5>
+                  <p class="card-text small text-secondary">
+                    Crushed stone (55 m³) and washed river sand (40 m³) for concrete &amp; sub-base.
+                  </p>
+                </div>
+                <div class="card-footer bg-transparent border-secondary-subtle small text-secondary">
+                  ~0.63 m³ / m²
+                </div>
+              </div>
+            </div>
+
+            <!-- Bricks / Blocks -->
+            <div class="col-md-6 col-lg-3">
+              <div class="card h-100 bg-body-tertiary border-secondary-subtle rounded-4 overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
+                  class="card-img-top object-fit-cover"
+                  style="height: 180px;"
+                  alt="Clay bricks and masonry blocks"
+                />
+                <div class="card-body">
+                  <span class="badge text-bg-secondary mb-2">Amount: 8,500 Units</span>
+                  <h5 class="card-title">Bricks &amp; Masonry Blocks</h5>
+                  <p class="card-text small text-secondary">
+                    Hollow concrete blocks and fired clay bricks for exterior and partition walls.
+                  </p>
+                </div>
+                <div class="card-footer bg-transparent border-secondary-subtle small text-secondary">
+                  Includes ~5% breakage
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="bulk-summary" role="tabpanel">
+          <div class="table-responsive rounded-4 border border-secondary-subtle">
+            <table class="table table-dark table-striped align-middle mb-0">
+              <thead>
+                <tr class="text-warning">
+                  <th>Material</th>
+                  <th>Estimated Amount (150 m²)</th>
+                  <th>Unit</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Structural Steel &amp; Rebar</td>
+                  <td>6.75</td>
+                  <td>Metric Tons</td>
+                </tr>
+                <tr>
+                  <td>Portland Cement</td>
+                  <td>600 (30 t)</td>
+                  <td>50 kg Bags</td>
+                </tr>
+                <tr>
+                  <td>Aggregates, Gravel &amp; Sand</td>
+                  <td>95</td>
+                  <td>Cubic Meters (m³)</td>
+                </tr>
+                <tr>
+                  <td>Bricks &amp; Masonry Blocks</td>
+                  <td>8,500</td>
+                  <td>Units</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS (PROGRESS BARS + ACCORDION) -->
+  <section id="skills" class="py-5 border-bottom border-secondary-subtle">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <h2 class="fw-bold mb-3">Engineering Skills</h2>
+          <div class="mb-3">
+            <div class="d-flex justify-content-between small mb-1">
+              <span>Structural Steel &amp; Welding</span>
+              <span>96%</span>
+            </div>
+            <div class="progress" style="height: 10px;">
+              <div class="progress-bar bg-warning" style="width: 96%;"></div>
+            </div>
+          </div>
+          <div class="mb-3">
+            <div class="d-flex justify-content-between small mb-1">
+              <span>Reinforced Concrete &amp; Mix Design</span>
+              <span>94%</span>
+            </div>
+            <div class="progress" style="height: 10px;">
+              <div class="progress-bar bg-info" style="width: 94%;"></div>
+            </div>
+          </div>
+          <div class="mb-3">
+            <div class="d-flex justify-content-between small mb-1">
+              <span>Site Surveying &amp; Project Management</span>
+              <span>91%</span>
+            </div>
+            <div class="progress" style="height: 10px;">
+              <div class="progress-bar bg-success" style="width: 91%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <h2 class="fw-bold mb-3">Construction FAQ (Accordion)</h2>
+          <div class="accordion" id="faqAccordion">
+            <div class="accordion-item bg-body-tertiary border-secondary-subtle">
+              <h2 class="accordion-header">
+                <button class="accordion-button bg-body-tertiary text-light" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                  How are material amounts calculated before starting a build?
+                </button>
+              </h2>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-secondary">
+                  Quantities are scaled from floor area, soil bearing capacity, and structural drawings plus a waste allowance.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item bg-body-tertiary border-secondary-subtle">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-body-tertiary text-light" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                  Do you handle both residential and commercial permits?
+                </button>
+              </h2>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-secondary">
+                  Yes—from soil testing and blueprints to handover inspections.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <section id="blog" class="py-5 border-bottom border-secondary-subtle">
+    <div class="container">
+      <h2 class="fw-bold mb-4">Latest from the Construction Blog</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 bg-body-tertiary border-secondary-subtle rounded-4">
+            <div class="card-body">
+              <span class="badge text-bg-warning text-dark mb-2">History</span>
+              <h5 class="card-title">Lessons from Dhul-Qarnayn's Iron &amp; Copper Wall</h5>
+              <p class="card-text text-secondary small">
+                How combining tensile reinforcement with protective coatings inspires modern seismic design.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 bg-body-tertiary border-secondary-subtle rounded-4">
+            <div class="card-body">
+              <span class="badge text-bg-info text-dark mb-2">Materials</span>
+              <h5 class="card-title">Curing Concrete in Changing Climates</h5>
+              <p class="card-text text-secondary small">
+                Practical hydration schedules to prevent micro-cracking and maximize 28-day strength.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 bg-body-tertiary border-secondary-subtle rounded-4">
+            <div class="card-body">
+              <span class="badge text-bg-success mb-2">Safety</span>
+              <h5 class="card-title">Checklist Before Pouring Foundations</h5>
+              <p class="card-text text-secondary small">
+                Rebar cover spacing, formwork bracing, and dewatering steps every crew should verify.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT US -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="card bg-body-tertiary border-secondary-subtle rounded-4 p-4">
+            <h2 class="fw-bold mb-2">Contact Us</h2>
+            <p class="text-secondary mb-4">Send your project scope or material inquiry to Dhul-Qarnayn Construction.</p>
+            <form id="contactForm" class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">Your Name</label>
+                <input type="text" class="form-control bg-dark border-secondary" required placeholder="Abebe Bikila" />
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Email Address</label>
+                <input type="email" class="form-control bg-dark border-secondary" required placeholder="name@example.com" />
+              </div>
+              <div class="col-12">
+                <label class="form-label">Project Details</label>
+                <textarea class="form-control bg-dark border-secondary" rows="3" required placeholder="Foundation, steel framing, timeline..."></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-warning text-dark rounded-pill px-4 fw-semibold">
+                  <i class="bi bi-send me-1"></i> Send Message
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CENTERED FOOTER WITH COLORED SOCIAL LINKS -->
+  <footer class="bg-black border-top border-secondary-subtle py-5">
+    <div class="container text-center">
+      <p class="fw-semibold text-light mb-3">Connect with Dhul-Qarnayn Construction</p>
+      <div class="d-flex justify-content-center align-items-center gap-3 mb-3">
+        <a href="https://youtube.com" target="_blank" rel="noopener" class="btn btn-danger text-white rounded-circle p-2 lh-1 shadow-sm" aria-label="YouTube">
+          <i class="bi bi-youtube fs-5"></i>
+        </a>
+        <a href="https://facebook.com" target="_blank" rel="noopener" class="btn btn-primary text-white rounded-circle p-2 lh-1 shadow-sm" aria-label="Facebook">
+          <i class="bi bi-facebook fs-5"></i>
+        </a>
+        <a href="https://twitter.com" target="_blank" rel="noopener" class="btn btn-info text-dark rounded-circle p-2 lh-1 shadow-sm" aria-label="Twitter">
+          <i class="bi bi-twitter-x fs-5"></i>
+        </a>
+        <a href="https://instagram.com" target="_blank" rel="noopener" class="btn btn-warning text-dark rounded-circle p-2 lh-1 shadow-sm" aria-label="Instagram">
+          <i class="bi bi-instagram fs-5"></i>
+        </a>
+      </div>
+      <p class="small text-secondary mb-0">&copy; 2026 Dhul-Qarnayn Construction. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- STORY MODAL -->
+  <div class="modal fade" id="storyModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content bg-dark border-warning-subtle">
+        <div class="modal-header border-secondary-subtle">
+          <h5 class="modal-title text-warning">Dhul-Qarnayn's Full Story &amp; Engineering Philosophy</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-secondary">
+          <p>
+            In Surah Al-Kahf, Dhul-Qarnayn responds to people between two barriers with discipline, fairness, and teamwork.
+            Instead of turning away or rushing an unverified wall, he set clear structural phases:
+          </p>
+          <ol class="mb-0 text-light">
+            <li class="mb-2"><strong>Site Assessment:</strong> Identified the exact gap between the two mountains.</li>
+            <li class="mb-2"><strong>Composite Reinforcement:</strong> Stacked iron blocks to carry tensile &amp; impact loads.</li>
+            <li class="mb-2"><strong>Protective Seal:</strong> Poured molten copper/bronze to bond and resist wear.</li>
+            <li><strong>Humility &amp; Stewardship:</strong> Credited God and left a lasting public asset.</li>
+          </ol>
+        </div>
+        <div class="modal-footer border-secondary-subtle">
+          <button type="button" class="btn btn-warning text-dark rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- QUOTE OFFCANVAS -->
+  <div class="offcanvas offcanvas-end bg-dark text-light border-start border-secondary-subtle" tabindex="-1" id="quoteDrawer">
+    <div class="offcanvas-header border-bottom border-secondary-subtle">
+      <h5 class="offcanvas-title text-warning">Quick Material Amount Estimator</h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <label class="form-label">Estimated Floor Area (m²)</label>
+      <input type="number" id="areaInput" class="form-control bg-dark border-secondary mb-3" value="150" min="10" />
+      <button class="btn btn-warning text-dark w-100 rounded-pill fw-semibold mb-3" id="calcBtn" type="button">
+        Calculate Amounts
+      </button>
+      <div id="estimateResult" class="p-3 rounded-3 bg-body-tertiary small text-secondary">
+        Click calculate to see estimated material quantities.
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="formToast" class="toast text-bg-success border-0" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body">Message received! Our engineering team will reply shortly.</div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Carousel slide counter
+    const carouselEl = document.getElementById('heroCarousel');
+    const counterEl = document.getElementById('carouselCounter');
+    carouselEl?.addEventListener('slid.bs.carousel', (e) => {
+      if (counterEl) counterEl.textContent = `Slide ${e.to + 1} / 3`;
+    });
+
+    // Interactive Material Amount Estimator
+    document.getElementById('calcBtn')?.addEventListener('click', () => {
+      const area = Math.max(10, Number(document.getElementById('areaInput').value) || 0);
+      const steelTons = (area * 0.045).toFixed(2);
+      const cementBags = Math.ceil(area * 4);
+      const aggregateM3 = Math.ceil(area * 0.63);
+      const blocks = Math.ceil(area * 56.7);
+      document.getElementById('estimateResult').innerHTML =
+        `<strong class="text-light">For ${area} m²:</strong><br>` +
+        `• Steel/Rebar: <span class="text-warning">${steelTons} tons</span><br>` +
+        `• Cement (50kg): <span class="text-info">${cementBags} bags</span><br>` +
+        `• Aggregates &amp; Sand: <span class="text-light">${aggregateM3} m³</span><br>` +
+        `• Bricks/Blocks: <span class="text-success">${blocks.toLocaleString()} units</span>`;
+    });
+
+    // Contact Form Toast
+    const contactForm = document.getElementById('contactForm');
+    const toastEl = document.getElementById('formToast');
+    contactForm?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      bootstrap.Toast.getOrCreateInstance(toastEl).show();
+      contactForm.reset();
+    });
+  </script>
+</body>
+</html>
